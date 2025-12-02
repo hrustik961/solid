@@ -1,0 +1,16 @@
+# Visual Studio Solution files
+*.suo
+*.user
+*.opensdf
+*.sln.docstates
+.vs/
+
+# Binaries and Object files
+[Bb]in/
+[Oo]bj/
+
+# Test results
+TestResults/
+
+# Editor-specific files (optional, but useful)
+.vscode/
